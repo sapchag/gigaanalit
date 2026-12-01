@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Временные артефакты прогонов
+data/out/run*/
+data/out/_*
+data/out/charges_hard.xlsx
+
+# Архивы пересоздаются из исходников и документов
+*.zip
+
+# Входные PDF/данные заказчика (не публиковать)
+БТ_гигаковорк.pdf
+Тестовое_задание_аналитик_GigaCowork.pdf
+
+# ОС / редакторы
+Thumbs.db
+.DS_Store
