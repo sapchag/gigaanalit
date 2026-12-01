@@ -5,6 +5,8 @@ __pycache__/
 
 # Временные артефакты прогонов
 data/out/run*/
+data/out/rc_*/
+data/out/rh_*/
 data/out/_*
 data/out/charges_hard.xlsx
 
